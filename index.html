@@ -7,6 +7,21 @@
 <meta name="description" content="Каталог событий Новосибирска на ближайшие субботу и воскресенье: выставки, спектакли, концерты, экскурсии — с ценой, возрастом и адресом.">
 <meta name="theme-color" content="#FBFAF7">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="canonical" href="https://photoalisa.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Планы на выходные">
+<meta property="og:title" content="Планы на выходные | Новосибирск">
+<meta property="og:description" content="Каталог событий Новосибирска на ближайшие субботу и воскресенье: выставки, спектакли, концерты, экскурсии. Некоммерческий проект.">
+<meta property="og:url" content="https://photoalisa.github.io/">
+<meta property="og:image" content="https://photoalisa.github.io/assets/hero-a.jpg">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://photoalisa.github.io/#website","url":"https://photoalisa.github.io/","name":"Планы на выходные","alternateName":"Планы на выходные | Новосибирск","description":"Каталог событий Новосибирска на ближайшие субботу и воскресенье. Некоммерческий проект.","inLanguage":"ru","publisher":{"@id":"https://photoalisa.github.io/#person"}},
+{"@type":"Person","@id":"https://photoalisa.github.io/#person","name":"Алиса Спиридонова","url":"https://photoalisa.github.io/","jobTitle":"Менеджер проектов"},
+{"@type":"WebPage","@id":"https://photoalisa.github.io/#page","url":"https://photoalisa.github.io/","name":"Планы на выходные | Новосибирск","isPartOf":{"@id":"https://photoalisa.github.io/#website"},"inLanguage":"ru"}]}
+</script>
 <style>
 @font-face{
   font-family:"Golos Text";
@@ -32,6 +47,7 @@ body{
   -webkit-font-smoothing:antialiased;
 }
 .wrap{width:100%;max-width:1220px;margin:0 auto;padding:0 24px}
+.narrow{max-width:720px;margin:0 auto}
 
 .brand{display:inline-flex;align-items:center;gap:14px;color:inherit;text-decoration:none;
   text-align:left}
@@ -77,8 +93,38 @@ a.go:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .shot--c{right:0;top:34px;width:clamp(158px,16.5vw,226px);aspect-ratio:16/9}
 .shot--d{right:3%;bottom:0;width:clamp(118px,13vw,178px);aspect-ratio:4/3}
 
+.mission{border-top:1px solid var(--line);padding:clamp(48px,7vh,88px) 0}
+.mission__text{font-family:var(--dsp);font-weight:500;font-size:clamp(21px,2.7vw,33px);
+  line-height:1.32;letter-spacing:-.02em;margin:16px 0 0;text-wrap:balance}
+
+.block{border-top:1px solid var(--line);padding:clamp(40px,6vh,72px) 0}
+.block h2{font-family:var(--dsp);font-weight:700;font-size:clamp(21px,2.1vw,28px);
+  line-height:1.2;letter-spacing:-.02em;margin:0 0 18px}
+.block p{margin:0 0 16px;font-size:clamp(16px,1.25vw,18px);line-height:1.62}
+.block p:last-child{margin-bottom:0}
+.block h3{font-family:var(--dsp);font-size:12px;font-weight:600;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--muted);margin:28px 0 12px}
+
+.list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.list li{position:relative;padding-left:26px;font-size:clamp(16px,1.25vw,18px);line-height:1.55}
+.list li::before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;
+  border-radius:50%;background:var(--accent)}
+.list--no li::before{background:transparent;border:1px solid var(--muted)}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:18px 24px;
+  margin:30px 0 0;padding-top:24px;border-top:1px solid var(--line)}
+.facts div{display:flex;flex-direction:column;gap:2px}
+.facts b{font-family:var(--dsp);font-weight:700;font-size:clamp(22px,2.4vw,30px);
+  letter-spacing:-.02em;line-height:1.1}
+.facts span{font-size:13px;color:var(--muted)}
+
+.links{display:flex;flex-wrap:wrap;gap:10px 24px;margin:22px 0 0;font-size:15px}
+.links a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(31,94,75,.3)}
+.links a:hover{color:var(--accent-hover)}
+.links a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+
 .foot{flex:none;padding-bottom:40px}
-.foot__inner{max-width:680px;margin:0 auto;padding-top:20px;border-top:1px solid var(--line);
+.foot__inner{max-width:720px;margin:0 auto;padding-top:20px;border-top:1px solid var(--line);
   font-size:13px;line-height:1.5;color:var(--muted)}
 .foot a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(31,94,75,.3)}
 .foot a:hover{color:var(--accent-hover)}
@@ -98,6 +144,7 @@ a.go:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
 </head>
 <body>
+<main>
 <section class="hero">
   <div class="wrap" style="position:relative">
     <figure class="shot shot--a"><img src="assets/hero-a.jpg" alt="Театр оперы и балета" width="620" height="349"></figure>
@@ -132,6 +179,72 @@ a.go:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
     </div>
   </div>
 </section>
+
+<section class="mission">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="eyebrow" style="margin:0">Зачем это</p>
+      <p class="mission__text">В Новосибирске каждые выходные проходит больше сотни событий. Дело не в том, что некуда пойти. Дело в том, что узнаёшь об этом в последний момент и по частям. Я собираю их в один каталог и обновляю дважды в неделю: полистал, выбрал, пошёл.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="narrow">
+      <h2>Откуда это взялось</h2>
+      <p>Чтобы найти, куда сходить в субботу, приходилось открывать десяток сайтов: музеи, театры, библиотеки, дома культуры. У каждого своя вёрстка и свой способ писать даты, часть афиш существует только картинкой, часть висит с прошлого месяца.</p>
+      <p>Из этой рутины и вырос каталог: афиши собираются автоматически, карточки проверяются руками, прошедшее убирается в архив. Сборку сайта и тексты я делаю одна.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="narrow">
+      <h2>Что делаю и чего не делаю</h2>
+      <p>Каждый выпуск проходит одни и те же четыре проверки: цена, возраст, адрес и отмены. Всё остальное делает сборка.</p>
+      <h3>Делаю</h3>
+      <ul class="list">
+        <li>Собираю афиши из 33 источников: музеи, театры, библиотеки, парки, культурные центры.</li>
+        <li>Проверяю в новых карточках цену, возраст и адрес.</li>
+        <li>Публикую выпуск в понедельник и пятницу.</li>
+      </ul>
+      <h3>Не делаю</h3>
+      <ul class="list list--no">
+        <li>Не продаю билеты и не беру комиссию.</li>
+        <li>Не показываю рекламу и не беру денег за место в подборке.</li>
+        <li>Не прошу регистрацию и не ставлю cookie для слежки за посетителями.</li>
+      </ul>
+      <div class="facts">
+        <div><b>275</b><span>событий в выпуске</span></div>
+        <div><b>113</b><span>площадок</span></div>
+        <div><b>33</b><span>источника афиш</span></div>
+        <div><b>2</b><span>выпуска в неделю</span></div>
+        <div><b>0 ₽</b><span>хостинг, аналитика, данные</span></div>
+      </div>
+      <p style="margin-top:18px;font-size:14px;color:var(--muted)">Цифры на 11 декабря 2026.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="narrow">
+      <h2>Кто делает</h2>
+      <p>Меня зовут Алиса Спиридонова. Я веду проект одна: источники, проверка карточек, вёрстка и тексты.</p>
+      <p>Каталог открыт для всех и остаётся бесплатным. Если увидели ошибку в карточке или знаете событие, которого нет, напишите через кнопку «Сообщить об ошибке» на странице события.</p>
+      <div class="links">
+        <a href="/plany-na-vyhodnye/">Открыть каталог</a>
+        <a href="/plany-na-vyhodnye/besplatno/">Бесплатные события</a>
+        <a href="/plany-na-vyhodnye/s-detmi/">С детьми</a>
+        <a href="/plany-na-vyhodnye/za-gorodom/">За городом</a>
+        <a href="/plany-na-vyhodnye/statyi/">Статьи о проекте</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
 
 <div class="wrap foot">
   <div class="foot__inner">
